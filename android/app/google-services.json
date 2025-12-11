@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1087062529832",
+    "project_id": "mobileassignment-e1653",
+    "storage_bucket": "mobileassignment-e1653.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087062529832:android:5b9cf25aca37377938221d",
+        "android_client_info": {
+          "package_name": "com.example.carFixer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCacVH3OpWcK1Z6rSHHa2y_zpSBtc6L2dE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087062529832:android:94441c11f8d1e13e38221d",
+        "android_client_info": {
+          "package_name": "com.example.car_fixer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCacVH3OpWcK1Z6rSHHa2y_zpSBtc6L2dE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
